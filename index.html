@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174d35">
+  <title>FarmTree Assist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">🌿</span><span>FarmTree <small>ASSIST</small></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    <nav id="nav"><a href="#dashboard">Dashboard</a><a href="#tree-check">Tree check</a><a href="#cases">My cases</a><a href="#tasks">Tasks</a><a href="#safety">Safety</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="dashboard">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR FARM, IN GOOD HANDS</p>
+        <h1>Grow healthier trees.<br><em>Make informed decisions.</em></h1>
+        <p class="hero-text">Keep tree observations, follow practical care reminders and prepare clear notes to discuss with an agriculture expert.</p>
+        <a class="primary-btn" href="#tree-check">＋ Start a tree check</a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a healthy tree">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="tree"><div class="crown"></div><div class="trunk"></div></div>
+        <span class="art-label">Healthy farms<br>start with observation</span>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Farm summary">
+      <article class="stat"><span>🌳</span><div><strong id="treeCount">0</strong><small>Tree checks saved</small></div></article>
+      <article class="stat"><span>📋</span><div><strong id="taskCount">3</strong><small>Care reminders</small></div></article>
+      <article class="stat"><span>🗂️</span><div><strong id="caseCount">0</strong><small>Open cases</small></div></article>
+    </section>
+
+    <section class="section" id="tree-check">
+      <div class="section-heading"><div><p class="eyebrow">OBSERVE & RECORD</p><h2>New tree check</h2></div><span class="tag">Photo-assisted record</span></div>
+      <div class="check-grid">
+        <form class="panel upload-panel" id="checkForm">
+          <label class="upload-zone" for="treePhoto">
+            <input id="treePhoto" type="file" accept="image/*">
+            <div id="photoPreview"><span class="upload-icon">📷</span><strong>Add a tree photo</strong><small>Choose a clear photo of the leaves, trunk or affected area.</small><span class="choose-btn">Choose photo</span></div>
+          </label>
+          <label>Tree or crop name<input id="cropName" required placeholder="e.g. Mango, Neem, Guava"></label>
+          <label>What did you notice?<select id="symptom"><option value="Leaf colour change">Leaf colour change</option><option value="Spots or marks on leaves">Spots or marks on leaves</option><option value="Wilting or drying">Wilting or drying</option><option value="Pest or insect activity">Pest or insect activity</option><option value="Growth looks normal">Growth looks normal</option><option value="Other observation">Other observation</option></select></label>
+          <label>Additional notes<textarea id="notes" rows="3" placeholder="When did you first notice it? Which part of the tree is affected?"></textarea></label>
+          <button class="primary-btn full" type="submit">Save tree check</button>
+          <p class="fine-print">This tool stores your observations on this device. It does not diagnose plant diseases.</p>
+        </form>
+        <aside class="panel guide-panel">
+          <div class="guide-icon">🔎</div><h3>How to take a useful photo</h3>
+          <ul><li>Take the photo in natural daylight.</li><li>Capture the whole tree and a close-up of the affected part.</li><li>Avoid blurry or very dark images.</li><li>Include healthy leaves for comparison.</li></ul>
+          <div class="notice"><strong>Remember</strong><p>Photo observations are not a confirmed diagnosis. Ask a local agriculture officer or qualified expert before treating a tree.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="section-heading"><div><p class="eyebrow">YOUR FARM RECORDS</p><h2>Recent tree checks</h2></div><span class="muted" id="caseHint">Saved on this device</span></div>
+      <div class="case-list" id="caseList"><div class="empty-state">🌱<strong>No tree checks yet</strong><span>Your saved observations will appear here.</span></div></div>
+    </section>
+
+    <section class="section" id="tasks">
+      <div class="section-heading"><div><p class="eyebrow">STAY ON TRACK</p><h2>Care reminders</h2></div></div>
+      <div class="task-grid" id="taskList">
+        <label class="task"><input type="checkbox"><span><strong>Walk around your trees</strong><small>Look for changes in leaves, branches and soil.</small></span></label>
+        <label class="task"><input type="checkbox"><span><strong>Check soil moisture</strong><small>Check the soil before deciding whether to water.</small></span></label>
+        <label class="task"><input type="checkbox"><span><strong>Clear the area safely</strong><small>Remove fallen debris where it is safe to do so.</small></span></label>
+      </div>
+    </section>
+
+    <section class="section safety-section" id="safety">
+      <div class="safety-icon">🛡️</div><div><p class="eyebrow">SAFETY FIRST</p><h2>Use expert-reviewed advice</h2><p>Do not apply pesticides, fertilizers or other treatments based only on a photo or an automated suggestion. Follow product labels and local guidance, and ask a qualified agriculture professional when you are unsure.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">🌿</span><span>FarmTree <small>ASSIST</small></span></a><span>Simple records for healthier farms.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
